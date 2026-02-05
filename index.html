@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Einí Granzella — Portfolio</title>
+  <meta name="description" content="Portfolio y CV de Einí Granzella." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">Einí Granzella</a>
+
+      <nav class="menu">
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="menciones.html">Menciones</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main class="container">
+    <section class="hero">
+      <h1>
+        Diseñadora UX/UI & Industrial  
+        <span>con foco en experiencias claras y funcionales</span>
+      </h1>
+
+      <p class="hero-text">
+        Trabajo en diseño digital y físico, combinando estrategia, usabilidad
+        y sensibilidad visual. Experiencia en UX/UI, POP y producto.
+      </p>
+
+      <div class="hero-actions">
+        <a href="proyectos.html" class="btn primary">Ver proyectos</a>
+        <a href="sobre-mi.html" class="btn">Sobre mí</a>
+      </div>
+    </section>
+
+    <!-- SECCIONES DESTACADAS -->
+    <section class="highlights">
+      <a href="proyectos.html" class="card">
+        <h2>Proyectos</h2>
+        <p>UX/UI, producto, POP y casos seleccionados.</p>
+      </a>
+
+      <a href="menciones.html" class="card">
+        <h2>Menciones</h2>
+        <p>Premios, bienales y reconocimientos.</p>
+      </a>
+
+      <a href="contacto.html" class="card">
+        <h2>Contacto</h2>
+        <p>Email, LinkedIn, Behance y más.</p>
+      </a>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer">
+      <p>© <span id="year"></span> Einí Granzella</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
